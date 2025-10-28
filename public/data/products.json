@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "8f7e6d5c-4b3a-2m1n-9p8q-7r6s5t4u3v2w",
+      "product": "Full Cream Milk 1L",
+      "price": 2.40,
+      "description": "Fresh Australian milk, perfect for your morning coffee or cereal.",
+      "tags": ["dairy", "breakfast", "low-sugar"],
+      "quantity": 120,
+      "category": "Beverages",
+      "backorders": false,
+  "image_url": "https://source.unsplash.com/600x600/?milk"
+    },
+    {
+      "id": "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p",
+      "product": "Organic Bananas 1kg",
+      "price": 4.99,
+      "description": "Fresh organic bananas. Perfect for smoothies or a healthy snack.",
+      "tags": ["vegan", "organic", "fruit", "promo"],
+      "quantity": 75,
+      "category": "Groceries",
+      "backorders": false,
+  "image_url": "https://source.unsplash.com/600x600/?bananas"
+    },
+    {
+      "id": "2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q",
+      "product": "Fresh Bread Loaf",
+      "price": 3.50,
+      "description": "Freshly baked artisan bread, perfect for sandwiches and toast.",
+      "tags": ["bakery", "breakfast"],
+      "quantity": 50,
+      "category": "Groceries",
+      "backorders": false,
+  "image_url": "https://source.unsplash.com/600x600/?bread"
+    },
+    {
+      "id": "3c4d5e6f-7g8h-9i0j-1k2l-3m4n5o6p7q8r",
+      "product": "Premium Coffee Beans 250g",
+      "price": 12.99,
+      "description": "Premium Arabica coffee beans, medium roast with rich flavor.",
+      "tags": ["beverages", "organic", "promo"],
+      "quantity": 40,
+      "category": "Beverages",
+      "backorders": true,
+  "image_url": "https://source.unsplash.com/600x600/?coffee,beans"
+    },
+    {
+      "id": "4d5e6f7g-8h9i-0j1k-2l3m-4n5o6p7q8r9s",
+      "product": "Natural Spring Water 6x1.5L",
+      "price": 6.99,
+      "description": "Pure natural spring water, perfect for hydration.",
+      "tags": ["beverages", "essential"],
+      "quantity": 200,
+      "category": "Beverages",
+      "backorders": false,
+  "image_url": "https://source.unsplash.com/600x600/?water,bottle"
+    },
+    {
+      "id": "5e6f7g8h-9i0j-1k2l-3m4n-5o6p7q8r9s0t",
+      "product": "Organic Fresh Eggs 12pk",
+      "price": 6.50,
+      "description": "Free-range organic eggs from local farms.",
+      "tags": ["organic", "protein", "breakfast"],
+      "quantity": 60,
+      "category": "Groceries",
+      "backorders": false,
+  "image_url": "https://source.unsplash.com/600x600/?eggs"
+    },
+    {
+      "id": "6f7g8h9i-0j1k-2l3m-4n5o-6p7q8r9s0t1u",
+      "product": "All-Purpose Cleaner",
+      "price": 4.99,
+      "description": "Powerful cleaning solution for multiple surfaces.",
+      "tags": ["cleaning", "household", "promo"],
+      "quantity": 150,
+      "category": "Household",
+      "backorders": true,
+  "image_url": "https://source.unsplash.com/600x600/?cleaner,cleaning"
+    },
+    {
+      "id": "7g8h9i0j-1k2l-3m4n-5o6p-7q8r9s0t1u2v",
+      "product": "Paper Towels 6pk",
+      "price": 8.99,
+      "description": "Strong and absorbent paper towels for everyday use.",
+      "tags": ["household", "essential"],
+      "quantity": 100,
+      "category": "Household",
+      "backorders": true,
+  "image_url": "https://source.unsplash.com/600x600/?paper,towels"
+    },
+    {
+      "id": "8h9i0j1k-2l3m-4n5o-6p7q-8r9s0t1u2v3w",
+      "product": "Shower Gel 500ml",
+      "price": 7.99,
+      "description": "Refreshing shower gel with natural extracts.",
+      "tags": ["personal-care", "promo"],
+      "quantity": 80,
+      "category": "Personal Care",
+      "backorders": false,
+  "image_url": "https://source.unsplash.com/600x600/?shower,gel"
+    },
+    {
+      "id": "9i0j1k2l-3m4n-5o6p-7q8r-9s0t1u2v3w4x",
+      "product": "Toothpaste Fresh Mint",
+      "price": 3.99,
+      "description": "Fluoride toothpaste for fresh breath and cavity protection.",
+      "tags": ["personal-care", "essential"],
+      "quantity": 120,
+      "category": "Personal Care",
+      "backorders": false,
+  "image_url": "https://source.unsplash.com/600x600/?toothpaste"
+    },
+    {
+      "id": "0j1k2l3m-4n5o-6p7q-8r9s-0t1u2v3w4x5y",
+      "product": "Organic Apples 1kg",
+      "price": 5.99,
+      "description": "Fresh and crispy organic apples.",
+      "tags": ["fruit", "organic", "promo"],
+      "quantity": 90,
+      "category": "Groceries",
+      "backorders": false,
+  "image_url": "https://source.unsplash.com/600x600/?apples,fruit"
+    }
+  ]
+}
